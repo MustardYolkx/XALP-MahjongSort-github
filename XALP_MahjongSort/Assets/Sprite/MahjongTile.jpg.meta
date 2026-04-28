@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: fd132899b1cb6c04e8ff2a367789bac0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MahjongTile_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eedd907d711c0e42b2e62d2f56e6da1
+      internalID: -2091596770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b02a294f0844114ab51e770d219edc2
+      internalID: -2003422921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_2
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2669af48031967946a520839db106fb1
+      internalID: 681306153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_3
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7de4c2589c9a7ee42951fb6e7cf2ee16
+      internalID: -991165617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_4
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a13196143131b44996d9420aa45d3c
+      internalID: 1634679335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_5
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c1c7cf637c27f746a2f4dcda1c53f6a
+      internalID: -310427417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_6
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bd0413f11f864946a5f00537242ca9e
+      internalID: -1041421274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_7
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1001
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4875d533b031d81418ffc28cb3bba867
+      internalID: -154501071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362729302397afc4481f53904c6e51c9
+      internalID: -1390258187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_9
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4aa3f6cab41db4b9abf4d9f44b149e
+      internalID: -647256239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_10
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e923f58ce0751944a9e6ecd3e9a938cd
+      internalID: -920833068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_11
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0090135563f728a47ba6946654051eb5
+      internalID: 747475120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_12
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabb75e78ccab924ab137bd8debdaad7
+      internalID: -356210389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_13
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bdbbaf876b28fc49a71f191838eeff0
+      internalID: -1397589654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_14
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838827cc222b4864f9a2b3ed6a1fa52a
+      internalID: 624297839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_15
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 785
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb2d4ec63750a242a9123edadb573c0
+      internalID: 749298618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbeb26a08f01bbf4f85a72db0e61c681
+      internalID: -1615211872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_17
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb94252077ee85348bb2a7f32cdf2b52
+      internalID: 542554147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_18
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b926bf301c7f7449b0e558083d2f251
+      internalID: -789073860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_19
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd51c0fe2d4bda4a880ac71a2d2fcac
+      internalID: 1912158222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_20
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd14b0d348def340850c545c968467e
+      internalID: 160341233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_21
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449dfb920de4dc346ac1a13325695dab
+      internalID: -769652968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_22
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cc2831a0ada447439ea6724f4e72dcd
+      internalID: 897912100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_23
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 570
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e499868966ffb644e96157e0d85a4bac
+      internalID: 1819707387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4be1aaaea416b64db7c7823a14401d4
+      internalID: 1172003828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_25
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfcce5bc0053f1449ebbd5bbccbf974
+      internalID: 141558224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_26
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85a21999b3d077a4891b2b769918071a
+      internalID: 484014698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2d172c01f9b7c4b886cbee3abbe136
+      internalID: -1692836461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_28
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e67009f259dd648be5d59a9269e2a6
+      internalID: 334787066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_29
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb05803d8318ce4c95fee1350f4402f
+      internalID: 1144453517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_30
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e088198c4b3881468c0ca730d18f975
+      internalID: -578031864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_31
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 351
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b060ee6b0a3c7449e0dfb0f3ebf74c
+      internalID: 110097133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_32
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281e20b4b9545a74c91b7902b49c6fcb
+      internalID: -1264245226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_33
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b26f395b77d8354f938f756ae38686e
+      internalID: -855567892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_34
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1dd69625343aaa49aae70dba78096c2
+      internalID: -1933941360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_35
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c7f9846e5e8c041b1637b3017a1093
+      internalID: -733044946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_36
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7319fef9d13f7d4489458b76b3c3eca0
+      internalID: 313343285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_37
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8ec7db980b4b149af2b7c9368e7a57
+      internalID: -399003835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_38
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3fa768268052c458d57aee717082c6
+      internalID: 500818399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_39
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 138
+        width: 136
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e221e758544bad4facb8c47c774527d
+      internalID: 55368820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_40
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc56027921484014292bc9d5ba1bcc4a
+      internalID: 1415208162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_41
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdfe97bad48e0343bf0170f1747e8b6
+      internalID: 1652273631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_42
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b664ef57dc00f0d4681c0fec8c6ecec8
+      internalID: -1492534844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_43
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb37e42c8cc8164fba76e1956f2f998
+      internalID: -325145284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_44
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be202461650fbea408b26b78b1680f51
+      internalID: -721831366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_45
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f99facc9e4abd438e8fa1d733fb3d8
+      internalID: 1431483274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_46
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2db88e29af9bc84cbcdb580e71189ad
+      internalID: -1036774807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MahjongTile_47
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 11
+        width: 135.75
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc54ea5fb72de742b5ed3265be8ca35
+      internalID: 2061328276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MahjongTile_0: -2091596770
+      MahjongTile_1: -2003422921
+      MahjongTile_10: -920833068
+      MahjongTile_11: 747475120
+      MahjongTile_12: -356210389
+      MahjongTile_13: -1397589654
+      MahjongTile_14: 624297839
+      MahjongTile_15: 749298618
+      MahjongTile_16: -1615211872
+      MahjongTile_17: 542554147
+      MahjongTile_18: -789073860
+      MahjongTile_19: 1912158222
+      MahjongTile_2: 681306153
+      MahjongTile_20: 160341233
+      MahjongTile_21: -769652968
+      MahjongTile_22: 897912100
+      MahjongTile_23: 1819707387
+      MahjongTile_24: 1172003828
+      MahjongTile_25: 141558224
+      MahjongTile_26: 484014698
+      MahjongTile_27: -1692836461
+      MahjongTile_28: 334787066
+      MahjongTile_29: 1144453517
+      MahjongTile_3: -991165617
+      MahjongTile_30: -578031864
+      MahjongTile_31: 110097133
+      MahjongTile_32: -1264245226
+      MahjongTile_33: -855567892
+      MahjongTile_34: -1933941360
+      MahjongTile_35: -733044946
+      MahjongTile_36: 313343285
+      MahjongTile_37: -399003835
+      MahjongTile_38: 500818399
+      MahjongTile_39: 55368820
+      MahjongTile_4: 1634679335
+      MahjongTile_40: 1415208162
+      MahjongTile_41: 1652273631
+      MahjongTile_42: -1492534844
+      MahjongTile_43: -325145284
+      MahjongTile_44: -721831366
+      MahjongTile_45: 1431483274
+      MahjongTile_46: -1036774807
+      MahjongTile_47: 2061328276
+      MahjongTile_5: -310427417
+      MahjongTile_6: -1041421274
+      MahjongTile_7: -154501071
+      MahjongTile_8: -1390258187
+      MahjongTile_9: -647256239
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

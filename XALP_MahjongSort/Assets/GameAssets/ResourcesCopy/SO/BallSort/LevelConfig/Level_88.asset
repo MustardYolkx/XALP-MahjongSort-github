@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1300f498dbfcf5488cf1350272e29f7, type: 3}
+  m_Name: Level_88
+  m_EditorClassIdentifier: 
+  levelIndex: 88
+  levelName: Level88
+  containerCount: 11
+  slotsPerContainer: 4
+  useRandomPlacement: 0
+  randomTileTypes: 
+  tilesPerType: 4
+  useManualContainerPositions: 0
+  manualContainerPositions: []
+  manualSlotConfigs:
+  - containerIndex: 0
+    slotIndex: 0
+    tileType: 11
+    tileHidden: 1
+  - containerIndex: 1
+    slotIndex: 0
+    tileType: 24
+    tileHidden: 1
+  - containerIndex: 2
+    slotIndex: 0
+    tileType: 21
+    tileHidden: 1
+  - containerIndex: 3
+    slotIndex: 0
+    tileType: 21
+    tileHidden: 1
+  - containerIndex: 4
+    slotIndex: 0
+    tileType: 23
+    tileHidden: 1
+  - containerIndex: 5
+    slotIndex: 0
+    tileType: 13
+    tileHidden: 1
+  - containerIndex: 6
+    slotIndex: 0
+    tileType: 21
+    tileHidden: 0
+  - containerIndex: 7
+    slotIndex: 0
+    tileType: 42
+    tileHidden: 0
+  - containerIndex: 8
+    slotIndex: 0
+    tileType: 23
+    tileHidden: 0
+  - containerIndex: 0
+    slotIndex: 1
+    tileType: 42
+    tileHidden: 1
+  - containerIndex: 1
+    slotIndex: 1
+    tileType: 42
+    tileHidden: 1
+  - containerIndex: 2
+    slotIndex: 1
+    tileType: 13
+    tileHidden: 1
+  - containerIndex: 3
+    slotIndex: 1
+    tileType: 11
+    tileHidden: 1
+  - containerIndex: 4
+    slotIndex: 1
+    tileType: 29
+    tileHidden: 1
+  - containerIndex: 5
+    slotIndex: 1
+    tileType: 24
+    tileHidden: 1
+  - containerIndex: 6
+    slotIndex: 1
+    tileType: 13
+    tileHidden: 0
+  - containerIndex: 7
+    slotIndex: 1
+    tileType: 24
+    tileHidden: 0
+  - containerIndex: 8
+    slotIndex: 1
+    tileType: 42
+    tileHidden: 0
+  - containerIndex: 0
+    slotIndex: 2
+    tileType: 29
+    tileHidden: 1
+  - containerIndex: 1
+    slotIndex: 2
+    tileType: 24
+    tileHidden: 1
+  - containerIndex: 2
+    slotIndex: 2
+    tileType: 51
+    tileHidden: 1
+  - containerIndex: 3
+    slotIndex: 2
+    tileType: 29
+    tileHidden: 1
+  - containerIndex: 4
+    slotIndex: 2
+    tileType: 51
+    tileHidden: 1
+  - containerIndex: 5
+    slotIndex: 2
+    tileType: 51
+    tileHidden: 1
+  - containerIndex: 6
+    slotIndex: 2
+    tileType: 23
+    tileHidden: 0
+  - containerIndex: 7
+    slotIndex: 2
+    tileType: 21
+    tileHidden: 0
+  - containerIndex: 8
+    slotIndex: 2
+    tileType: 23
+    tileHidden: 0
+  - containerIndex: 0
+    slotIndex: 3
+    tileType: 53
+    tileHidden: 0
+  - containerIndex: 1
+    slotIndex: 3
+    tileType: 13
+    tileHidden: 0
+  - containerIndex: 2
+    slotIndex: 3
+    tileType: 11
+    tileHidden: 0
+  - containerIndex: 3
+    slotIndex: 3
+    tileType: 51
+    tileHidden: 0
+  - containerIndex: 4
+    slotIndex: 3
+    tileType: 11
+    tileHidden: 0
+  - containerIndex: 5
+    slotIndex: 3
+    tileType: 53
+    tileHidden: 0
+  - containerIndex: 6
+    slotIndex: 3
+    tileType: 53
+    tileHidden: 0
+  - containerIndex: 7
+    slotIndex: 3
+    tileType: 53
+    tileHidden: 0
+  - containerIndex: 8
+    slotIndex: 3
+    tileType: 29
+    tileHidden: 0
+  containerLockConfigs:
+  - containerIndex: 1
+    isLocked: 1
+    unlockType: 53
+    unlockCount: 0
+  - containerIndex: 2
+    isLocked: 1
+    unlockType: 53
+    unlockCount: 0
+  - containerIndex: 3
+    isLocked: 1
+    unlockType: 53
+    unlockCount: 0
+  - containerIndex: 4
+    isLocked: 1
+    unlockType: 53
+    unlockCount: 0
+  expansionContainerPosition: {x: 0, y: 0}

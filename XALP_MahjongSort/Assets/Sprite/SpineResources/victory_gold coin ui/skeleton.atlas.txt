@@ -1,0 +1,23 @@
+skeleton.png
+size:582,1463
+filter:Linear,Linear
+pma:true
+星光
+bounds:367,604,213,223
+offsets:20,6,235,240
+金币/铜钱
+bounds:318,303,299,215
+rotate:90
+金币/铜钱(绿)
+bounds:2,2,314,299
+金币/铜钱(绿) 拷贝
+bounds:318,2,299,232
+rotate:90
+金币/铜钱2
+bounds:2,303,314,299
+铜币堆
+bounds:2,604,354,363
+rotate:90
+铜币堆 发光
+bounds:2,960,491,501
+offsets:16,16,524,532

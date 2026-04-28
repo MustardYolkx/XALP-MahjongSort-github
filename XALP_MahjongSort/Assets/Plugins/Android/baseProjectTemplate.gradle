@@ -1,0 +1,23 @@
+plugins {
+    // credentials 1.6.0-rc02 要求 AGP 8.6.0+；R8/D8 需正确处理 Kotlin 元数据
+    // 需 Gradle 8.x 且建议 JDK 17（Unity 若仍用 JDK 11 可能报错，可改回 7.4.2）
+    id 'com.android.application' version '8.6.0' apply false
+    id 'com.android.library' version '8.6.0' apply false
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+
+// 对所有子项目强制 core/kotlin/credentials 版本（Kotlin 统一 1.9.22）
+subprojects {
+    configurations.all {
+        resolutionStrategy {
+            force 'androidx.core:core:1.13.1'
+            force 'org.jetbrains.kotlin:kotlin-stdlib:1.9.22'
+            force 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.22'
+            force 'androidx.credentials:credentials:1.6.0-rc02'
+            force 'androidx.credentials:credentials-play-services-auth:1.6.0-rc02'
+        }
+    }
+}

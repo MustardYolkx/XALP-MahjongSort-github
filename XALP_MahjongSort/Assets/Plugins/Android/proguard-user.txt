@@ -1,0 +1,78 @@
+# KBMSDK: 避免 D8/mergeExtDex 报错 "Companion could not be found in class AFj1cSDK"（AppsFlyer 混淆类）
+-keep class com.appsflyer.** { *; }
+-keepclassmembers class com.appsflyer.** { *; }
+
+# Kotlin 元数据 / Companion 保留（若 AppsFlyer 内部使用）
+-keepattributes *Annotation*
+-keepclassmembers class * {
+    static ** Companion;
+}
+
+# --- Google Credential Manager 问题的精确修复 ---
+# 1. 明确保留 CredentialManager 接口中，作为 Java 调用入口的 public static 方法。
+#    这会阻止 R8 移除“桥接方法”。
+-keepclassmembers interface androidx.credentials.CredentialManager {
+    public static androidx.credentials.CredentialManager create(android.content.Context);
+}
+
+# 2. 保留 Companion 类的构造函数。
+#    这是防止 R8 将其优化成 -CC 类的“杀手锏”。
+#    这样可以确保 Companion 对象的原始结构不被破坏。
+-keepclassmembers class androidx.credentials.CredentialManager$Companion {
+    <init>();
+}
+
+# 3. （可选，但推荐作为保险）保留所有 credential 异常类，防止异常类型信息丢失。
+-keep public class androidx.credentials.exceptions.* { *; }
+
+# --- KBMSDK: Unity 通过 JNI 调用的入口类，类名与方法名/签名不得被混淆 ---
+# Unity: new AndroidJavaClass("com.kaboom.casual.api") + CallStatic("Init", "Login", ...)
+-keep class com.kaboom.casual.api { *; }
+
+# Init 内 Gson 反序列化用的配置类，保留类与无参构造，避免 Abstract classes can't be instantiated
+-keep class com.kaboom.casual.SDKConfig { *; }
+
+# --- KBMSDK: 以下为自定义类防混淆规则，避免 Gson/JNI/反射 在 Release 下失效 ---
+
+# 1) 支付/订单：Gson 解析 Unity 传入的 orderInfo/productInfo，字段名混淆会导致 parse 得到空对象
+-keep class com.kaboom.api.sdkdata.DSDKOrderInfo { *; }
+-keep class com.kaboom.api.sdkdata.DSDKProductInfo { *; }
+
+# 2) 所有 sdkdata：Init/API 各子模块用 Gson 解析配置与数据（DSDKLogCfg、DSDKUnityCfg、DSDKBillingCfg、DSDKAdCfg、DSDKAdInfo 等），字段名需保留
+-keep class com.kaboom.api.sdkdata.** { *; }
+
+# 3) 发给 Unity 的消息类型与消息体：msgType 等键名混淆会导致 Unity 收不到正确类型（全变成 SDK2C_Base_Default）
+-keep interface com.kaboom.api.sdkenum.ESDKUnityMsg { *; }
+-keep class com.kaboom.api.sdkenum.ESDKUnityMsg { *; }
+-keep class com.kaboom.api.sdkmsg.** { *; }
+
+# 4) 所有 sdkenum：常量/枚举用于 Gson、注解、与 Unity 约定数值，混淆会导致 JSON 键或数值错乱；EnumTypeAdapter 依赖枚举名与 @SerializedName 反射
+-keep class com.kaboom.api.sdkenum.** { *; }
+-keep interface com.kaboom.api.sdkenum.** { *; }
+
+# 5) casual 内与 JSON 互转的数据类（上报等）
+-keep class com.kaboom.casual.DSDKReportGPIRData { *; }
+-keep class com.kaboom.casual.DSDKReportMIRData { *; }
+
+# 6) 所有 sdkinterface：Unity/内部通过接口名、方法名反射或 JNI 调用，需保留
+-keep interface com.kaboom.api.sdkinterface.** { *; }
+-keep class * implements com.kaboom.api.sdkinterface.** { *; }
+
+# --- KBMSDK: Unity 通过反射/JNI 调用的接口，避免 R8 裁剪导致 ClassNotFoundException ---
+-keep interface com.kaboom.casual.ISDKLoginListener { *; }
+-keep class * implements com.kaboom.casual.ISDKLoginListener { *; }
+-keep interface com.kaboom.api.sdkinterface.ISDKLoginListener { *; }
+-keep class * implements com.kaboom.api.sdkinterface.ISDKLoginListener { *; }
+
+# Unity AndroidJavaProxy 按类名查找，避免被 R8 裁剪导致 ClassNotFoundException
+-keep interface com.kaboom.casual.ISDKDynamicSuperPropertyGetter { *; }
+-keep class * implements com.kaboom.casual.ISDKDynamicSuperPropertyGetter { *; }
+-keep interface com.kaboom.casual.ISDKAdListener { *; }
+-keep class * implements com.kaboom.casual.ISDKAdListener { *; }
+-keep interface com.kaboom.api.sdkinterface.ISDKDynamicSuperPropertyGetter { *; }
+-keep class * implements com.kaboom.api.sdkinterface.ISDKDynamicSuperPropertyGetter { *; }
+
+ # crashsight sdk
+-keep public class com.uqm.crashsight.** { *; }
+-dontwarn com.uqm.crashsight.core.**
+-keep class com.uqm.crashsight.core.** { *; }

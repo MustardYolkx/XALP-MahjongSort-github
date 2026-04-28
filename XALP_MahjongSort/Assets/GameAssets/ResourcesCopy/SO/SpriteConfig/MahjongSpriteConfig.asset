@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef348dbe18c5f7046b8d937b1a83f935, type: 3}
+  m_Name: MahjongSpriteConfig
+  m_EditorClassIdentifier: 
+  useSprites: 1
+  wan1: {fileID: 21300000, guid: f94bcf5f2e4359149843800d29105554, type: 3}
+  wan2: {fileID: 21300000, guid: 07ddf171d1fb79e4191d1cb2d2a87cc0, type: 3}
+  wan3: {fileID: 21300000, guid: d48b05512826e77408f9d92bd8fee095, type: 3}
+  wan4: {fileID: 21300000, guid: 3ef33084188ca774ab8731f95bd589e5, type: 3}
+  wan5: {fileID: 21300000, guid: 8a12f8f89ba1c534cb726a67d71a7d6c, type: 3}
+  wan6: {fileID: 21300000, guid: f4797dfdd4ecdab4fa36d8b28368bbee, type: 3}
+  wan7: {fileID: 21300000, guid: dd98f6210636a6f4096ff229952c616b, type: 3}
+  wan8: {fileID: 21300000, guid: d26c16c54e9c7fd4a950ad0358365cb2, type: 3}
+  wan9: {fileID: 21300000, guid: 65a048c77a82d5e4aad925d91601808f, type: 3}
+  tong1: {fileID: 21300000, guid: 7f45f086c6b112c47a161ff1ac287971, type: 3}
+  tong2: {fileID: 21300000, guid: da5b916a290546c46b89b5f7f1eaa91c, type: 3}
+  tong3: {fileID: 21300000, guid: 3292392cf58360d49a3f837c2e1b2d9c, type: 3}
+  tong4: {fileID: 21300000, guid: e4e8d2201bf875e4e8be1a36aac75452, type: 3}
+  tong5: {fileID: 21300000, guid: 44cf41e4a68c882488e5dee725ef0a1a, type: 3}
+  tong6: {fileID: 21300000, guid: 2d0f2c14252cdd64aa80889e6de6dbc9, type: 3}
+  tong7: {fileID: 21300000, guid: 69aecc7ab76c92f4dab83c6bdff92663, type: 3}
+  tong8: {fileID: 21300000, guid: 4b21ac4a17165b944b24903fba1b5daa, type: 3}
+  tong9: {fileID: 21300000, guid: ad06227f9267d8e459876211583552ca, type: 3}
+  tiao1: {fileID: 21300000, guid: 75ec0e37ffc6ddc469ad886d6d72fa23, type: 3}
+  tiao2: {fileID: 21300000, guid: e223ccff1ccf3d64faeaab71700e4ecb, type: 3}
+  tiao3: {fileID: 21300000, guid: 1db48362be54569449189ca9dd01f0e6, type: 3}
+  tiao4: {fileID: 21300000, guid: 472a84b866fd3324dbbfa6adfd7494b8, type: 3}
+  tiao5: {fileID: 21300000, guid: 033143fef4f97ef4080a46a0e8ea9729, type: 3}
+  tiao6: {fileID: 21300000, guid: e7e3e978ce8ad4e449522d44a2590ee6, type: 3}
+  tiao7: {fileID: 21300000, guid: 42c9f6180c7409c40aa295c27ca253a7, type: 3}
+  tiao8: {fileID: 21300000, guid: 80f9aeecabdc6ff4b909f74b32824e77, type: 3}
+  tiao9: {fileID: 21300000, guid: edb0556a9e1858346a34789e9d8f5a1b, type: 3}
+  fengDong: {fileID: 21300000, guid: 0afc7d78dd9a88c4d8325372411f8723, type: 3}
+  fengNan: {fileID: 21300000, guid: 3fcf993dd88453044bbef5e8b3457f0a, type: 3}
+  fengXi: {fileID: 21300000, guid: d31f324ddd389a742b459083b3b6da91, type: 3}
+  fengBei: {fileID: 21300000, guid: df05beca7ce5cf64bbfa93ce711e1609, type: 3}
+  jianZhong: {fileID: 21300000, guid: c08d03ab2dbac364194783d3975e3068, type: 3}
+  jianFa: {fileID: 21300000, guid: 974e8e67a4f2e414ab043f2910827da2, type: 3}
+  jianBai: {fileID: 21300000, guid: 1f40b1636be102541b56975918137688, type: 3}
+  type1: {fileID: 21300000, guid: f94bcf5f2e4359149843800d29105554, type: 3}
+  type2: {fileID: 21300000, guid: 7f45f086c6b112c47a161ff1ac287971, type: 3}
+  type3: {fileID: 21300000, guid: 75ec0e37ffc6ddc469ad886d6d72fa23, type: 3}
+  type4: {fileID: 21300000, guid: c08d03ab2dbac364194783d3975e3068, type: 3}
+  type5: {fileID: 21300000, guid: 974e8e67a4f2e414ab043f2910827da2, type: 3}
+  wanColor: {r: 1, g: 0.5, b: 0.5, a: 1}
+  tongColor: {r: 0.5, g: 1, b: 0.5, a: 1}
+  tiaoColor: {r: 0.5, g: 0.5, b: 1, a: 1}
+  fengColor: {r: 1, g: 1, b: 0.5, a: 1}
+  jianColor: {r: 1, g: 0.5, b: 1, a: 1}
+  simpleColor1: {r: 1, g: 0.5, b: 0.5, a: 1}
+  simpleColor2: {r: 0.5, g: 1, b: 0.5, a: 1}
+  simpleColor3: {r: 0.5, g: 0.5, b: 1, a: 1}
+  simpleColor4: {r: 1, g: 1, b: 0.5, a: 1}
+  simpleColor5: {r: 1, g: 0.5, b: 1, a: 1}

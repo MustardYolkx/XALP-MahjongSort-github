@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa0ad2d15be1a054a940a9f94be64d6f, type: 3}
+  m_Name: List_WallPaper
+  m_EditorClassIdentifier: 
+  _wallPaperSprites:
+  - {fileID: 11400000, guid: b1f7df7f28e97984482cbfd25f8ef31d, type: 2}
+  - {fileID: 11400000, guid: eede9206465cdea42aa6e6094a9ed16d, type: 2}
+  - {fileID: 11400000, guid: 20eea5e989b64ae449f2d11307bf9247, type: 2}
+  - {fileID: 11400000, guid: fc536bd9fdc0ed84fbc1c84a0d99fd30, type: 2}
+  - {fileID: 11400000, guid: b566ec589611d934882fbe6849597d1a, type: 2}
+  - {fileID: 11400000, guid: fe077673b453f1a4ca4a30d118632890, type: 2}
+  - {fileID: 11400000, guid: 82459680ef44ed448a0708f97c2f7228, type: 2}

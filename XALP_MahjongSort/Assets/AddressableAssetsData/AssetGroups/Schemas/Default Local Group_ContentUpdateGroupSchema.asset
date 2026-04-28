@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834b5087d578d24c926ce20cd31e6d6, type: 3}
+  m_Name: Default Local Group_ContentUpdateGroupSchema
+  m_EditorClassIdentifier: 
+
+  containerCount: 2
+  slotsPerContainer: 4
+  useRandomPlacement: 0
+  randomTileTypes: 290000003300000035000000
+  tilesPerType: 4
+  useManualContainerPositions: 0
+  manualContainerPositions: []
+  manualSlotConfigs:
+  - containerIndex: 0
+    slotIndex: 0
+    tileType: 51
+    tileHidden: 0
+  - containerIndex: 1
+    slotIndex: 0
+    tileType: 51
+    tileHidden: 0
+  - containerIndex: 1
+    slotIndex: 1
+    tileType: 51
+    tileHidden: 0
+  - containerIndex: 1
+    slotIndex: 2
+    tileType: 51
+    tileHidden: 0
+

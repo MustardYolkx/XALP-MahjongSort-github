@@ -1,0 +1,32 @@
+{
+    "enableFacebookLogin": true,
+    "facebookAppId": "1714866669493631",
+    "facebookClientToken": "9757f17d371b1714084966a280133c68",
+    "developmentMode": false,
+    "enableGoogleLogin": false,
+    "googleWebClientId": "",
+    "useCredentialManagerForGoogleLogin": true,
+    "enableAppsFlyer": true,
+    "appsFlyerDevKey": "CB2M9xZKcria2JjtfLssoL",
+    "enableAppLovin": true,
+    "appLovinSdkKey": "qVzUOnhXTfFmcB3DUhZgTNGbFuXTeoEqBcuArQ5Et7M8vNhIim7msHAkh1Bf9ychr2gCODKndwkB58zbxHZJxc",
+    "appLovinRewardedVideoAdUnitId": "e3beef917d0747de",
+    "appLovinBannerAdUnitId": "0915fb033a337be5",
+    "appLovinInterstitialAdUnitId": "7e7976c597079a00",
+    "admobAppId": "ca-app-pub-9802853090520012~4164478115",
+    "enableThinkData": true,
+    "thinkDataDev": {
+        "thinkDataServerUrl": "",
+        "thinkDataAppId": ""
+    },
+    "thinkDataRelease": {
+        "thinkDataServerUrl": "https://kaboom-bi-230522.kaboomplanet.com",
+        "thinkDataAppId": "52dfeb28b5ac470b9fbff0cbb398d68e"
+    },
+    "enableFirebase": false,
+    "enableGuestLogin": false,
+    "enablePayments": false,
+    "enableCrashSight": false,
+    "crashSightAppId": "",
+    "enableFairGuard": false
+}

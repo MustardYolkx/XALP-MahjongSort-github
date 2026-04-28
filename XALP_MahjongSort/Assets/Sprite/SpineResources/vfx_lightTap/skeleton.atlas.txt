@@ -1,0 +1,7 @@
+skeleton.png
+size:490,490
+filter:Linear,Linear
+pma:true
+LightCircle
+bounds:2,2,486,486
+offsets:7,7,500,500

@@ -1,0 +1,37 @@
+package com.kbm.sdk;
+
+import android.util.Log;
+
+// 导入Unity的类，用于调用Unity方法
+import com.unity3d.player.UnityPlayer;
+
+/**
+ * KBM SDK Android原生库 - 用于与Unity通信
+ */
+public class KBMSDKLib {
+    private static final String TAG = "KBMSDK";
+    
+    /**
+     * 打印消息并调用Unity方法的示例
+     * @param message 从Unity传入的消息
+     * @return 操作是否成功
+     */
+    public static boolean printMessage(String message) {
+        try {
+            // 打印消息
+            String combinedMessage = message + "android";
+            Log.d(TAG, "收到来自Unity的消息: " + combinedMessage);
+            
+            // 调用Unity的方法
+            Log.d(TAG, "开始调用Unity方法...");
+            UnityPlayer.UnitySendMessage("KBMSDKManager", "UnityPrintMethod", message);
+            
+            Log.d(TAG, "通信完成");
+            return true;
+        } catch (Exception e) {
+            Log.e(TAG, "处理消息时发生错误: " + e.getMessage());
+            e.printStackTrace();
+            return false;
+        }
+    }
+}

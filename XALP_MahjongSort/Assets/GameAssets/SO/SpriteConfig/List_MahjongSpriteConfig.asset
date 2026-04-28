@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ab2ea25da7572a4c9a97383ea37010e, type: 3}
+  m_Name: List_MahjongSpriteConfig
+  m_EditorClassIdentifier: 
+  configList:
+  - {fileID: 11400000, guid: e52d5d2dcbfbd254f853ea7abbe67261, type: 2}
+  - {fileID: 11400000, guid: 03476c20a255b6e45b1e9e259947d380, type: 2}
+  - {fileID: 11400000, guid: ad43faec22d87754da41fa540f000d18, type: 2}
+  - {fileID: 11400000, guid: 15c17b5f84af4ec488ab53038eacc3c2, type: 2}
+  - {fileID: 11400000, guid: 7d53a536fa4794942b35236765dd6882, type: 2}
+  - {fileID: 11400000, guid: 27c3289ea8d00874787177b49ea81c07, type: 2}

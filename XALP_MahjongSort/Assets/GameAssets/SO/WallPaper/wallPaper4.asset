@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0955eba5e049ce141a1ca48ae937cc4d, type: 3}
+  m_Name: wallPaper4
+  m_EditorClassIdentifier: 
+  isDefualt: 0
+  itemName: zoo
+  index: 4
+  previewImage: {fileID: 21300000, guid: cdb05e221f502824191c699203a65c9a, type: 3}
+  wallPaper: {fileID: 21300000, guid: 99afb199e53ddd142b2ac41b3fc724ea, type: 3}
+  itemGetType: 1
+  value: 2000
